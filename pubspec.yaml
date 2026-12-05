@@ -1,7 +1,7 @@
 name: active_matrimonial_flutter_app
 description: Bicholan matrimonial mobile app with Firebase, authentication, notifications, and admin integration.
 publish_to: 'none' 
-version: 2.6.0+1
+version: 2.6.0+2
 
 environment:
   sdk: ^3.6.0
